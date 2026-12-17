@@ -8,13 +8,15 @@ iconUrl: "https://darting.dev/favicon.png"
 previewImage: "https://darting.dev/og-image.png"
 type: agent
 pricing:
-  type: top-up
+  type: freemium
   tiers:
-    - name: Free credits
-      price: $10
-    - name: Top-up
-      price: From $5
-  details: Prepaid credits with no subscription. New accounts start with $10 free. Model tokens and sandbox compute (about $0.66/hr) are metered at provider list price with no markup. Credits never expire; agents pause at $0.
+    - name: Free
+      price: $0
+    - name: Pro
+      price: $20/month
+    - name: Teams
+      price: $25/seat/month
+  details: Plans cover cloud sandboxes and weekly sandbox hours (Free 10, Pro 80, Teams 100 per member); sandbox time is never charged. Every new account starts with 7 days of Pro, no card needed. AI is paid separately with Managed AI units ($200 a unit a month), pay-as-you-go AI credits, your own Anthropic, OpenAI or OpenRouter API key, or a connected Claude, Codex, Antigravity, z.ai or Grok subscription.
 highlights:
   - title: Cloud first
     description: Prompt from the web or your phone. Agents keep working after you close the lid — no laptop or IDE to keep open.
